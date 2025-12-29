@@ -1,0 +1,22 @@
+
+<svg width="200" height="200" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0.5" dy="0.5" stdDeviation="0.5" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <path d="M17.5 19C20.5376 19 23 16.5376 23 13.5C23 10.4624 20.5376 8 17.5 8C17.2163 8 16.9391 8.02157 16.669 8.06318C15.8819 5.1659 13.1904 3 10 3C6.13401 3 3 6.13401 3 10C3 10.2458 3.01265 10.4886 3.03734 10.7276C1.28254 11.4422 1 13.2504 1 14.5C1 16.9853 3.01472 19 5.5 19H17.5Z" 
+        fill="#E0E7FF" stroke="#4F46E5" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <g filter="url(#shadow)">
+    <path d="M9 11H13L15 13V18C15 18.5523 14.5523 19 14 19H9C8.44772 19 8 18.5523 8 18V12C8 11.4477 8.44772 11 9 11Z" 
+          fill="white" stroke="#4F46E5" stroke-width="1"/>
+    <path d="M13 11V13H15" stroke="#4F46E5" stroke-width="1" stroke-linejoin="round"/>
+    <line x1="9.5" y1="14.5" x2="13.5" y2="14.5" stroke="#4F46E5" stroke-width="0.8"/>
+    <line x1="9.5" y1="16.5" x2="12" y2="16.5" stroke="#4F46E5" stroke-width="0.8"/>
+  </g>
+
+  <path d="M17 12.5L18.5 14L20 12.5" stroke="#10B981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18.5 14V10" stroke="#10B981" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
