@@ -3,13 +3,15 @@
 
 <main class="container mt-4">
 
-  <div class="hero-section text-center">
+  <section class="hero-section text-center">
     <h1>Web Converter</h1>
     <h2>Convert your files nice and easy</h2>
-  </div>
+  </section>
 
-  <div>
-    <h2 class="text-center">Choose the best tool for your work</h2>
+  <section>
+    <div class="text-center section-header mt-5">
+      <h2 class="">Choose the best tool for your work</h2>
+    </div>
     <div class="row mt-4">
       <div class="col-md-3 mb-4">
         <div class="card h-100">
@@ -33,10 +35,10 @@
         </div>
       </div>
     </div>
-  </div>
+  </section>
 
 
-  <div class="feature-grid mt-5">
+  <section class="feature-grid mt-5">
     <div class="card">
       <div class="card-body text-center">
         <h3 class="card-title">
@@ -67,9 +69,9 @@
         </p>
       </div>
     </div>
-  </div>
+  </section>
 
-  <div class="mt-5 pt-4">
+  <section class="mt-5 pt-4">
     <div class="section-header text-center">
       <h2>How to Use</h2>
     </div>
@@ -115,7 +117,7 @@
         </div>
       </div>
     </div>
-  </div>
+  </section>
 
 </main>
 
